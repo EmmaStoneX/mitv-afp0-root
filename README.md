@@ -109,6 +109,7 @@ mitv-azfp0-root/
 │   ├── 05-module-and-persistence.md← ④ lcs_perm.ko + ⑤⑥ 持久化
 │   ├── 06-verification-rollback.md ← 验证/回滚/踩过的坑
 │   ├── 07-dead-ends.md             ← 被实测判死的方向（省你时间）
+│   ├── 08-iot-kernel-root-methodology.md ← 通用方法论（可迁移到其他 IoT 设备）
 │   └── appendix-20261221-final-report.md  ← 当时的中文最终报告原文
 └── artifacts/
     └── lcs_device_symvers.txt      ← 从设备 .ko 收割的 803 条 CRC（MODVERSIONS 用）

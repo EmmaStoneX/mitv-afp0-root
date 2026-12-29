@@ -100,6 +100,7 @@ mitv-azfp0-root/
 │   ├── 05-module-and-persistence.md lcs_perm.ko + persistence (seclabel / class core)
 │   ├── 06-verification-rollback.md verification / re-run / rollback / pitfalls
 │   ├── 07-dead-ends.md             dead ends (tested negative results)
+│   ├── 08-iot-kernel-root-methodology.md  general methodology (portable to other IoT devices)
 │   └── appendix-20261221-final-report.md   original Chinese final report
 └── artifacts/ lcs_device_symvers.txt (803 device CRCs)
 
