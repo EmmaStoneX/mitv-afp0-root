@@ -1,0 +1,13 @@
+*.o
+*.ko
+*.mod.c
+*.mod.o
+*.elf
+probe70
+lcs_perm.img
+lcs_res.img
+lcs.img
+logs/
+probe/
+__pycache__/
+.venv/
