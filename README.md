@@ -110,9 +110,12 @@ mitv-azfp0-root/
 │   ├── 06-verification-rollback.md ← 验证/回滚/踩过的坑
 │   ├── 07-dead-ends.md             ← 被实测判死的方向（省你时间）
 │   ├── 08-iot-kernel-root-methodology.md ← 通用方法论（可迁移到其他 IoT 设备）
+│   ├── 09-proc-root-recon-20261230.md    ← root 域 /proc 侦察增量（pagetrace 泄漏 / 页地图 / adb 5555）
 │   └── appendix-20261221-final-report.md  ← 当时的中文最终报告原文
 └── artifacts/
-    └── lcs_device_symvers.txt      ← 从设备 .ko 收割的 803 条 CRC（MODVERSIONS 用）
+    ├── lcs_device_symvers.txt      ← 从设备 .ko 收割的 803 条 CRC（MODVERSIONS 用）
+    ├── box-kallsyms-20261230.txt.gz ← 设备全量 kallsyms（158,089 符号，gzip；kptr_restrict=0 时读出）
+    └── box-vmallocinfo-20261230.txt ← /proc/vmallocinfo 314 行（同上，带地址）
 
 > ⚠️ `exploit/`、`module/`、`scripts/` 的代码**暂不公开**（文档正文中对这些路径的引用保留）。
 ```

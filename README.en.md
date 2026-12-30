@@ -101,8 +101,9 @@ mitv-azfp0-root/
 │   ├── 06-verification-rollback.md verification / re-run / rollback / pitfalls
 │   ├── 07-dead-ends.md             dead ends (tested negative results)
 │   ├── 08-iot-kernel-root-methodology.md  general methodology (portable to other IoT devices)
+│   ├── 09-proc-root-recon-20261230.md     root-domain /proc recon (pagetrace leak, page maps, adb 5555)
 │   └── appendix-20261221-final-report.md   original Chinese final report
-└── artifacts/ lcs_device_symvers.txt (803 device CRCs)
+└── artifacts/ lcs_device_symvers.txt · box-kallsyms-20261230.txt.gz · box-vmallocinfo-20261230.txt
 
 > ⚠️ The code in `exploit/`, `module/`, `scripts/` is **withheld for now**
 > (doc references to those paths remain).

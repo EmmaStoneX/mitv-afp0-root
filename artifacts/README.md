@@ -3,6 +3,8 @@
 | 文件 | 说明 |
 |---|---|
 | `lcs_device_symvers.txt` | 从**设备上 30 个 vendor `.ko` 的 `__versions` 段**收割出来的 803 条符号 CRC，标准 `Module.symvers` 格式（`0xCRC<tab>symbol<tab>vmlinux<tab>EXPORT_SYMBOL`）。编 `lcs_perm.ko` 时把它当 `Module.symvers` → `CONFIG_MODVERSIONS` 的 CRC 才能对上。 |
+| `box-kallsyms-20261230.txt.gz` | 设备 `/proc/kallsyms` 全量（`kptr_restrict=0` 时读出）：**158,089 符号 / 5,359,565 B**，gzip 1,263,646 B。解压 `zcat` 即标准 kallsyms 文本（`c0108000 T stext` …）。 |
+| `box-vmallocinfo-20261230.txt` | 设备 `/proc/vmallocinfo`（314 行，带地址与调用者，同上 `kptr_restrict=0` 时）。 |
 
 关键条目：
 
